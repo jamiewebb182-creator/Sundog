@@ -139,9 +139,9 @@ export const portfolio: PortfolioItem[] = [
     title: "Victorian Style Front Door Panels",
     price: "From £1,200",
     desc: "Four bespoke Victorian-style stained glass panels, with rosettes, rondels and jewels, to match the original transom window.",
-    image: "/images/portfolio-003.jpg",
-    imageWidth: 557,
-    imageHeight: 790,
+    image: "/images/portfolio-003-v2.jpg",
+    imageWidth: 1000,
+    imageHeight: 1449,
     palette: 1,
   },
   {
