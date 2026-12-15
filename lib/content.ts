@@ -174,6 +174,16 @@ export const portfolio: PortfolioItem[] = [
     imageHeight: 886,
     palette: 0,
   },
+  {
+    code: "007",
+    title: "Art Deco Long Window Panel",
+    price: "From £1,300",
+    desc: "An original Art Deco-style design, made for a client in Bristol for a floor-to-ceiling window in a kitchen extension.",
+    image: "/images/portfolio-007.jpg",
+    imageWidth: 594,
+    imageHeight: 2048,
+    palette: 1,
+  },
 ];
 
 /**
