@@ -170,6 +170,9 @@ export function CommissionForm({
           </div>
         </fieldset>
 
+        {/* Colour tool section — hidden until the tool is built.
+            Turn it back on with `showColourSection` in lib/content.ts. */}
+        {orderForm.showColourSection && (
         <fieldset>
           <legend>{orderForm.legendColour}</legend>
           <div className="colour-tool">
@@ -186,6 +189,7 @@ export function CommissionForm({
             </div>
           </div>
         </fieldset>
+        )}
 
         <fieldset>
           <legend>{orderForm.legendMeasurements}</legend>

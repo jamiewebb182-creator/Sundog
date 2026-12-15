@@ -196,6 +196,9 @@ export const orderForm = {
   projectNote: "None of these are essential on their own — just give us enough to picture the piece.",
   notesLabel: "Describe the design",
   notesHelp: "Needed if you haven't added a portfolio piece, photo or drawing above.",
+  // Set to true to show the "Choose your colours" section on the commission
+  // page again, once the colour tool is ready.
+  showColourSection: false,
   legendColour: "Choose your colours",
   colourHeadline: "Coming in the next iteration",
   colourBody:
