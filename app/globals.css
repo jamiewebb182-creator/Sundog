@@ -138,7 +138,7 @@ section.block:last-child { margin-bottom: 0; }
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
 .contact-list { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .contact-list li { display: flex; gap: 12px; align-items: baseline; font-size: 15px; }
-.contact-list .k { color: var(--ink-faint); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.08em; width: 112px; flex: none; font-family: "JetBrains Mono", monospace; }
+.contact-list .k { color: var(--ink-faint); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.08em; width: 92px; flex: none; font-family: "JetBrains Mono", monospace; }
 .socials { display: flex; gap: 10px; margin-top: 22px; }
 .social-link { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); font-size: 13.5px; font-weight: 500; text-decoration: none; }
 .social-link:hover { background: var(--surface); }

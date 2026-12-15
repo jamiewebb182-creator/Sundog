@@ -63,10 +63,8 @@ export default function HomePage() {
             <p>{site.contactIntro}</p>
           </div>
           <ul className="contact-list">
-            <li><span className="k">Email me:</span><span><a href={`mailto:${site.email}`}>{site.email}</a></span></li>
-            <li><span className="k">Phone me:</span><span><a href={`tel:+44${site.phone.replace(/\s/g, "").replace(/^0/, "")}`}>{site.phone}</a></span></li>
             <li>
-              <span className="k">WhatsApp me:</span>
+              <span className="k">WhatsApp:</span>
               <span>
                 <a
                   href={`https://wa.me/44${site.phone.replace(/\s/g, "").replace(/^0/, "")}?text=${encodeURIComponent(site.whatsappMessage)}`}
@@ -77,6 +75,8 @@ export default function HomePage() {
                 </a>
               </span>
             </li>
+            <li><span className="k">Email:</span><span><a href={`mailto:${site.email}`}>{site.email}</a></span></li>
+            <li><span className="k">Phone:</span><span><a href={`tel:+44${site.phone.replace(/\s/g, "").replace(/^0/, "")}`}>{site.phone}</a></span></li>
           </ul>
           <Link className="social-link" href="/commission" style={{ marginTop: 20 }}>
             <span>Get an estimate</span>
