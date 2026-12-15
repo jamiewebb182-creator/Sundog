@@ -159,9 +159,9 @@ export const portfolio: PortfolioItem[] = [
     title: "Earth & Moon Window Panel",
     price: "From £250",
     desc: "A traditional Victorian-style panel, commissioned as a tribute to my client’s daughters, with two roundels representing the goddesses of the earth and moon.",
-    image: "/images/portfolio-005.jpg",
+    image: "/images/portfolio-005-v2.jpg",
     imageWidth: 1000,
-    imageHeight: 1401,
+    imageHeight: 1393,
     palette: 3,
   },
   {
