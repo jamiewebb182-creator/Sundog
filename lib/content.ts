@@ -30,6 +30,8 @@ export const site = {
   contactIntro: "Based in Bristol, working on doors and windows across the South West. Whatsapp or Email is preferred.",
   email: "jamie.webb182@gmail.com",
   phone: "07752373965",
+  // The message that's already typed in when someone taps "WhatsApp me".
+  whatsappMessage: "Hi Jamie, I'd like to ask about a stained glass panel.",
   location: "Brislington, Bristol, UK",
   instagram: "@sundog_stained_glass",
 
